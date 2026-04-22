@@ -57,25 +57,29 @@ const portfolioData = {
   projects: [
     {
       title: "Splash (Influencer Platform)",
-      description: "Final Year Project. An influencer and brand collaboration platform with AI-powered matching and campaign analytics.",
+      description: "An influencer brand collaboration platform with AI-powered matching and campaign analytics.",
+      image: "/projects/splash.png",
       tech: ["Next.js", "TypeScript", "Gemini AI", "Drizzle", "Flux", "Full-Stack"],
       link: "https://github.com/Haroon-12/Splash"
     },
     {
-      title: "E2E Messaging (WhatsApp-like)",
+      title: "E2E Messaging",
       description: "A secure messaging application encrypted using AES and RSA, providing true end-to-end privacy.",
+      image: "/projects/e2e.png",
       tech: ["React.js", "Node.js", "AES/RSA", "Socket.io"],
       link: "https://github.com/Haroon-12/E2E-Messaging"
     },
     {
       title: "EventHub",
       description: "A modern event discovery and management platform with a focus on seamless user interaction.",
+      image: "/projects/eventhub.png",
       tech: ["React", "Tailwind CSS", "Framer Motion"],
       link: "https://github.com/Haroon-12/EventHub"
     },
     {
       title: "Cafe Management",
       description: "A comprehensive solution for managing cafe operations, from orders to inventory and personnel.",
+      image: "/projects/cafe.png",
       tech: ["MERN Stack", "Express", "MongoDB"],
       link: "https://github.com/Haroon-12/CafeManagementSystem"
     }

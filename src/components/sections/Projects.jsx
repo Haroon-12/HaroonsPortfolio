@@ -24,8 +24,21 @@ export const Projects = ({ data }) => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.1 }}
               viewport={{ once: true }}
-              style={{ display: 'flex', flexDirection: 'column', padding: 'clamp(1.5rem, 2vw, 2.5rem)', border: 'none', background: 'rgba(255, 255, 255, 0.45)' }}
+              style={{ display: 'flex', flexDirection: 'column', padding: '0', border: 'none', background: 'rgba(255, 255, 255, 0.45)', overflow: 'hidden' }}
             >
+              {project.image && (
+                <div style={{ width: '100%', height: '220px', overflow: 'hidden', position: 'relative' }}>
+                  <img 
+                    src={project.image} 
+                    alt={project.title} 
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.5s ease' }}
+                    onMouseOver={(e) => e.currentTarget.style.transform = 'scale(1.1)'}
+                    onMouseOut={(e) => e.currentTarget.style.transform = 'scale(1)'}
+                  />
+                  <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to bottom, transparent 60%, rgba(255,255,255,0.45))' }} />
+                </div>
+              )}
+              <div style={{ display: 'flex', flexDirection: 'column', flex: 1, padding: 'clamp(1.5rem, 2vw, 2.5rem)' }}>
               <div style={{ marginBottom: '1.5rem' }}>
                 <h3 style={{ fontSize: 'clamp(1.2rem, 3vw, 1.5rem)', fontWeight: '800', marginBottom: '1rem', color: 'var(--secondary-color)' }}>
                   {project.title}
@@ -49,11 +62,11 @@ export const Projects = ({ data }) => {
                   target="_blank" 
                   rel="noreferrer" 
                   className="btn-secondary"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.5rem', fontSize: '0.85rem' }}
                 >
                   <Code2 size={16} /> View Code
                 </a>
               </div>
+            </div>
             </motion.div>
           ))}
         </div>

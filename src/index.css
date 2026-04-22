@@ -111,6 +111,40 @@ section {
   box-shadow: 0 6px 20px rgba(79, 70, 229, 0.35);
 }
 
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--primary-color);
+  padding: 0.6rem 1.5rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 100px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  border: 1px solid rgba(79, 70, 229, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+.btn-secondary:hover {
+  background: var(--primary-color);
+  color: #ffffff;
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.2);
+}
+
+.btn-secondary svg {
+  transition: transform 0.3s ease;
+}
+
+.btn-secondary:hover svg {
+  transform: rotate(15deg) scale(1.1);
+}
+
 /* Responsive Grid Adjustments */
 @media (max-width: 768px) {
   .section-title {
